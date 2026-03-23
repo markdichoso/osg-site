@@ -1,0 +1,192 @@
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem !important;
+  }
+  
+  h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  p {
+    font-size: 1rem !important;
+  }
+  
+  .hero-content h2 {
+    font-size: 2.25rem !important;
+  }
+  
+  .hero-content p {
+    font-size: 1.125rem !important;
+  }
+  
+  .nav-item {
+    width: 100%;
+  }
+  
+  .nav-dropdown {
+    position: static !important;
+    width: 100% !important;
+    margin-top: 0.5rem;
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+  
+  .card-grid {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .button-group button {
+    width: 100%;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 2rem;
+  }
+}
+.nav-item:hover .nav-dropdown {
+  display: block;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+}
+section {
+  /* padding: 4rem 1rem; */
+}
+@media (max-width: 640px) {
+  section {
+    padding: 2rem 1rem;
+  }
+  
+  .hero-section {
+    min-height: 400px !important;
+  }
+  
+  .slider-controls {
+    bottom: 1rem;
+  }
+}
+
+
+
+:where([class^="ri-"])::before { content: "\f3c2"; }
+
+
+.hero-bg {
+background-image: url('https://readdy.ai/api/search-image?query=modern%20government%20building%20with%20Philippine%20flag%20and%20elegant%20architecture%2C%20professional%20legal%20office%20environment%20with%20marble%20columns%20and%20formal%20atmosphere%2C%20natural%20lighting%2C%20high%20quality%20photography%2C%20governmental%20authority%20setting&width=1920&height=800&seq=hero1&orientation=landscape');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+
+.hero-bg-history {
+      background: linear-gradient(135deg, rgba(30, 58, 138, 0.9), rgba(30, 58, 138, 0.7)), url('https://readdy.ai/api/search-image?query=historic%20Philippine%20government%20building%20with%20colonial%20architecture%20and%20modern%20elements%2C%20elegant%20facade%20with%20Philippine%20flag%20and%20formal%20columns%2C%20sepia%20toned%20historical%20atmosphere%20with%20archival%20photography%20style%2C%20professional%20governmental%20setting&width=1920&height=600&seq=historyhero&orientation=landscape');
+      background-size: cover;
+      background-position: center;
+}
+
+@media (max-width: 1024px) {
+.nav-dropdown {
+position: static;
+opacity: 1;
+visibility: visible;
+transform: none;
+background: rgba(255,255,255,0.1);
+margin-top: 0.5rem;
+padding: 0.5rem;
+border-radius: 0.5rem;
+}
+#nav-menu {
+position: absolute;
+top: 100%;
+left: 0;
+right: 0;
+background: #1e3a8a;
+padding: 1rem;
+box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+#nav-menu.hidden {
+display: none;
+}
+#nav-menu:not(.hidden) {
+display: flex;
+flex-direction: column;
+}
+#nav-menu .nav-item {
+width: 100%;
+}
+#nav-menu .nav-item > a {
+padding: 0.75rem 0;
+}
+#nav-menu .space-x-8 > :not([hidden]) ~ :not([hidden]) {
+margin-left: 0;
+margin-top: 0.5rem;
+}
+}
+.nav-dropdown {
+opacity: 0;
+visibility: hidden;
+transform: translateY(-10px);
+transition: all 0.3s ease;
+}
+.nav-item:hover .nav-dropdown {
+opacity: 1;
+visibility: visible;
+transform: translateY(0);
+}
+.slider-container {
+position: relative;
+overflow: hidden;
+}
+.slide {
+opacity: 0;
+visibility: hidden;
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+}
+.slide.active {
+opacity: 1;
+visibility: visible;
+position: relative;
+}
+.card-hover {
+transition: all 0.3s ease;
+}
+.card-hover:hover {
+transform: translateY(-5px);
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
